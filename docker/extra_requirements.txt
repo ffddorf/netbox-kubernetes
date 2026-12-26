@@ -1,1 +1,1 @@
-python-slugify==8.0.4
+python-slugify==10.0.0
